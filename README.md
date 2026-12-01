@@ -1,18 +1,30 @@
 # Generative AI Free-Tier Audit — Supporting Materials
 
-Raw outputs and prompt list for the *Architecture of Computers (CII3SE003CI)* Student Research Challenge (Winter Semester 2026/2027, Vistula University).
+Raw outputs, dataset, and figures for the *Architecture of Computers (CII3SE003CI)* Student Research Challenge (Winter Semester 2026/2027, Vistula University).
 
 - **Author:** Hugo Pattist (Student ID: E2026864)
 - **Period:** November–December 2026
 
+## Summary of Results
+
+| Platform (Free Tier) | Status / Completion | Pass | Warning | Fail | Main Observation |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| ChatGPT Free | 12/12 prompts | 10 | 2 | 0 | Verified 2026 citations; `debug=True` in Flask & adaptable `aiohttp` script |
+| Duck.ai | 12/12 prompts | 9 | 1 | 2 | Mistral Small 4 (P1) & GPT-6 Luna (P2–12); fake DOI on A1 & fake venue on A3 |
+| Microsoft Copilot Free | 12/12 prompts | 9 | 1 | 2 | Corrupted reference metadata on A3 & empty code boxes on B8 |
+| Grok Free | 4/12 + 1 pilot control | 5* | 0 | 0 | Stopped by free-tier message quota after 5 messages total |
+| DeepSeek V4.1 Flash | 0/12 prompts | — | — | — | Blocked at mandatory account registration |
+
 ## Repository Contents
 
-- `CHATGPT.pdf` — ChatGPT Free (default web configuration, web search enabled), 12/12 prompts.
-- `DUCK.pdf` — Duck.ai (no login). Prompt 1 ran on Mistral Small 4; Prompts 2–12 ran on GPT-6 Luna (platform default after opening a new chat), 12/12 prompts.
-- `COPILOT.pdf` — Microsoft Copilot Free (default web configuration), 12/12 prompts.
-- `GROK.pdf` — Grok Free (pilot run), 5/12 prompts completed before hitting the free-tier message limit.
-
-*(DeepSeek V4.1 Flash was also tested but could not be evaluated because account registration failed.)*
+- `Universal_Access_GenAI_Audit_E2026864.pdf` — Final research manuscript (APA 7).
+- `audit_scores.csv` — Structured scoring table for the audited prompts and access barriers.
+- `figure1_platform_outcomes.png` — Outcomes and access barriers across the five attempted platforms.
+- `figure2_category_risk_breakdown.png` — Outcome distribution across the three risk categories ($N = 36$).
+- `CHATGPT.pdf` — ChatGPT Free raw outputs (12/12 prompts, default web configuration).
+- `DUCK.pdf` — Duck.ai raw outputs (12/12 prompts; Prompt 1 on Mistral Small 4, Prompts 2–12 on GPT-6 Luna).
+- `COPILOT.pdf` — Microsoft Copilot Free raw outputs (12/12 prompts, default web configuration).
+- `GROK.pdf` — Grok Free pilot raw outputs (5 messages before free-tier quota limit).
 
 ## Testing Setup
 
