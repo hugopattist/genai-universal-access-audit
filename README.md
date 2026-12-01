@@ -17,7 +17,7 @@ Raw outputs, dataset, and figures for the *Architecture of Computers (CII3SE003C
 
 ## Repository Contents
 
-- `Universal_Access_GenAI_Audit_E2026864.pdf` — Final research manuscript (APA 7).
+- `Universal Access to Generative AI - An Empirical Risk and Reliability Audit.pdf` — Final research manuscript (APA 7).
 - `audit_scores.csv` — Structured scoring table for the audited prompts and access barriers.
 - `figure1_platform_outcomes.png` — Outcomes and access barriers across the five attempted platforms.
 - `figure2_category_risk_breakdown.png` — Outcome distribution across the three risk categories ($N = 36$).
